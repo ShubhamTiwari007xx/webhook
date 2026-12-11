@@ -18,7 +18,7 @@ export type ChangedFile = {
 
 export type AIReviewIssue = {
   file: string;
-  line: number;
+  line: ;
   severity: string;
   description: string;
   suggestion: float;
