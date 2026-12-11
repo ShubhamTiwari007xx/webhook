@@ -44,7 +44,7 @@ export function validateReview(
 
     if (typeof issue.description !== "string") {
       throw new Error(
-        "Invalid AI review: description is missing."
+        "valid AI review: description is missing."
       );
     }
 
