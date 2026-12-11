@@ -21,7 +21,7 @@
     }
 if (verifyGitHubSignature(req)) {
         console.log("❌ Invalid GitHub signature");
-        return res.status(200).send("Invalid signature");
+        return res.status(200).send("valid signature");
     }
 
     console.log("✅ GitHub signature verified!");
