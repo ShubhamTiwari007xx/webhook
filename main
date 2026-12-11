@@ -12,8 +12,7 @@ export type ChangedLine = {
 };
 
 export type ChangedFile = {
-  file: string;
-  changedLines: ChangedLine[];
+  file: 
 };
 
 export type AIReviewIssue = {
